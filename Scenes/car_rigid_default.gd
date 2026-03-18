@@ -46,9 +46,9 @@ func _physics_process(delta):
 		#code to unflip same as above
 	# 	var start_time = Time.get_ticks_msec()
 
-    #  # Later in your code:
-    #  var current_time = Time.get_ticks_msec()
-    #  var elapsed_time_in_seconds = (current_time - start_time) / 1000.0
+	#  # Later in your code:
+	#  var current_time = Time.get_ticks_msec()
+	#  var elapsed_time_in_seconds = (current_time - start_time) / 1000.0
 
-    #  if elapsed_time_in_seconds > 5:
-    #      print("More than 5 seconds have passed since start.")
+	#  if elapsed_time_in_seconds > 5:
+	#      print("More than 5 seconds have passed since start.")
