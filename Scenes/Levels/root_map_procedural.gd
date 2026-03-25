@@ -18,6 +18,7 @@ func _ready():
 	var start_y = screensize.y * 3/4 + (-hill_range + randi() % hill_range*2)
 	terrain.append(Vector2(0, start_y))  # Initialize the terrain with the starting point
 	add_hills(true)  # Initially generate hills to the right of the start point
+
 func _process(delta):
 	# Calculate the lookahead distance based on the car's velocity or a minimum value
 	var lookahead = screensize.x / 2 + max(car_1.linear_velocity.x, 100)
@@ -70,11 +71,12 @@ func add_hills(to_right: bool):
 		var shape = CollisionPolygon2D.new()
 		var ground = Polygon2D.new()
 		# Reverse the polygon points for leftward generation
-		poly.reverse()
+		#poly.reverse()
 		static_body_2d.add_child(shape)
 		# Ensure the polygon closes by adding points at the bottom
 		poly.append(Vector2(terrain[0].x, screensize.y * 2))
 		poly.append(Vector2(start.x, screensize.y * 2))
+		poly.reverse()
 		shape.polygon = poly
 		ground.polygon = poly
 		# Apply the texture to the ground

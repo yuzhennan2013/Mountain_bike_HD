@@ -1,6 +1,6 @@
-[gd_scene load_steps=6 format=3 uid="uid://desnpseqwro2p"]
+[gd_scene format=3 uid="uid://desnpseqwro2p"]
 
-[ext_resource type="Script" path="res://Scenes/car_rigid_default.gd" id="1_feo03"]
+[ext_resource type="Script" uid="uid://123fsmbntrm8" path="res://Scenes/car_rigid_default.gd" id="1_feo03"]
 [ext_resource type="Texture2D" uid="uid://70rf2y70c7rm" path="res://Sprites/Vehicles/RedCar.png" id="1_ns0fv"]
 [ext_resource type="PackedScene" uid="uid://cumoo2gehyl0x" path="res://Scenes/wheel_rigid_default.tscn" id="2_ovlo6"]
 
@@ -13,40 +13,41 @@ absorbent = true
 radius = 55.0
 height = 330.0
 
-[node name="car_rigid_default" type="RigidBody2D" groups=["car_default"]]
+[node name="car_rigid_default" type="RigidBody2D" unique_id=1870133699 groups=["car_default"]]
 mass = 300.0
 physics_material_override = SubResource("PhysicsMaterial_omu0j")
 can_sleep = false
 script = ExtResource("1_feo03")
 
-[node name="PinJoint2D" type="PinJoint2D" parent="."]
+[node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=819693653]
 position = Vector2(-90, 65)
 node_a = NodePath("..")
 node_b = NodePath("Wheel_Rigid_default")
 softness = 0.02
 
-[node name="Wheel_Rigid_default" parent="PinJoint2D" instance=ExtResource("2_ovlo6")]
+[node name="Wheel_Rigid_default" parent="PinJoint2D" unique_id=1387991204 instance=ExtResource("2_ovlo6")]
 
-[node name="PinJoint2D2" type="PinJoint2D" parent="."]
+[node name="PinJoint2D2" type="PinJoint2D" parent="." unique_id=1241612400]
 position = Vector2(65, 65)
 node_a = NodePath("..")
 node_b = NodePath("Wheel_Rigid_default")
 softness = 0.03
 
-[node name="Wheel_Rigid_default" parent="PinJoint2D2" instance=ExtResource("2_ovlo6")]
+[node name="Wheel_Rigid_default" parent="PinJoint2D2" unique_id=1190551814 instance=ExtResource("2_ovlo6")]
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=832014512]
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_ns0fv")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2081091601]
 position = Vector2(-10, 16)
 rotation = 1.5708
 scale = Vector2(0.6, 0.6)
 shape = SubResource("CapsuleShape2D_pauyt")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=477369576]
 offset = Vector2(300, 0)
+process_callback = 0
 limit_smoothed = true
 position_smoothing_enabled = true
 drag_horizontal_enabled = true

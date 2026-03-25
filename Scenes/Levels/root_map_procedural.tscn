@@ -1,21 +1,21 @@
-[gd_scene load_steps=3 format=3 uid="uid://cbri5b8a3oxba"]
+[gd_scene format=3 uid="uid://cbri5b8a3oxba"]
 
-[ext_resource type="Script" path="res://Scenes/Levels/root_map_procedural.gd" id="1_48n6x"]
+[ext_resource type="Script" uid="uid://dumbkblmk1vku" path="res://Scenes/Levels/root_map_procedural.gd" id="1_48n6x"]
 [ext_resource type="PackedScene" uid="uid://desnpseqwro2p" path="res://Scenes/car_rigid_default.tscn" id="2_d4al4"]
 
-[node name="Root_map_procedural" type="Node"]
+[node name="Root_map_procedural" type="Node" unique_id=491096841]
 script = ExtResource("1_48n6x")
 
-[node name="Line2D" type="Line2D" parent="."]
+[node name="Line2D" type="Line2D" parent="." unique_id=1137188305]
 top_level = true
 z_index = 1
 default_color = Color(0.42177, 0.79899, 0.289514, 1)
 texture_mode = 1
 antialiased = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1372476183]
 
-[node name="car1" parent="." instance=ExtResource("2_d4al4")]
+[node name="car1" parent="." unique_id=614379169 instance=ExtResource("2_d4al4")]
 position = Vector2(152, 152)
 
-[node name="Polygon2D" type="Polygon2D" parent="."]
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=829220828]
